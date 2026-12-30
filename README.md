@@ -61,4 +61,6 @@ Copy that file to describe another desk. Supply the credits explicitly. The engi
 
 `npm run build` replaces the sample outputs and regenerates the viewer. New receipt IDs and bundle digests are normal. Use `npm run verify -- --rebuild` to check the published artifacts without replacing them. Only generated Markdown from [the fictional case](case/harbor.json) enters the isolated files scope. The build uses the published [pack workflow](https://github.com/HiveForensics-AI/knolo-core/blob/main/docs/guides/pack-share-mount.md) and [receipt workflow](https://github.com/HiveForensics-AI/knolo-core/blob/main/docs/guides/receipt-bundle.md).
 
-The original examples, illustration, code and pack are released under Apache-2.0. OpenAI Codex created and tested this entry with the human entrant's authorization. The human entrant confirmed the contribution license.
+## Authorship and license
+
+I’m the entrant and have reviewed this work. At my request, an AI coding agent produced and tested the pack, reader and analysis code. I confirm my right to contribute this work under Apache-2.0.
