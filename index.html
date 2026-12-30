@@ -1,23 +1,594 @@
 <!doctype html>
-<html lang="zh-CN">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <meta name="theme-color" content="#203e68" />
-    <link rel="icon" type="image/svg+xml" href="/nightsky.svg" />
-    <!-- gallery-seo:start -->
-    <title>NightSky 夜之空 · 让不会的事情，变成会做的事情</title>
-    <meta name="description" content="让不会的事情，变成会做的事情。从真实场景出发，通过完整教程与实践找到自己的方向。">
-    <meta name="robots" content="noindex, nofollow">
-    <meta property="og:type" content="website">
-    <meta property="og:title" content="NightSky 夜之空 · 让不会的事情，变成会做的事情">
-    <meta property="og:description" content="让不会的事情，变成会做的事情。从真实场景出发，通过完整教程与实践找到自己的方向。">
-    <!-- gallery-seo:end -->
-    <script type="module" crossorigin src="/assets/index-BXVBYsr5.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-B-5MJfgH.css">
-  </head>
-  <body>
-    <div id="root"></div>
-    <noscript>NightSky 夜之空，通过完整教程与实践找到自己的方向。请启用 JavaScript 使用搜索、学习记录和模拟助手。</noscript>
-  </body>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; connect-src 'none'; form-action 'none'; base-uri 'none'">
+<title>Six bylines, one camera · Harborwatch</title>
+<style>:root{--ink:#132f30;--green:#075e56;--clay:#b43d21;--muted:#536260;--paper:#faf6e9;--line:#cecdbd;--soft:#eae7d8;--mono:ui-monospace,Consolas,monospace;--serif:Georgia,"Times New Roman","Songti SC",SimSun,serif}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.5 system-ui,"Microsoft YaHei",sans-serif}
+button{font:inherit;color:inherit;cursor:pointer;border:none;background:none;padding:0}
+button:focus-visible,summary:focus-visible{outline:3px solid #157c9f;outline-offset:3px}
+button:hover:not([aria-pressed=true]),summary:hover{color:var(--clay)}
+.wrap{max-width:1190px;padding:0 38px;margin:auto}
+.mast,.hero,.bar,footer,.across,#legend,#slices,#data,.answers,.lang{display:flex;align-items:center}
+.mast,.bar,.hero,footer,.across,#legend{justify-content:space-between}
+.mast{border-bottom:1px solid var(--ink);padding:15px 0 12px}
+.brand{display:flex;gap:9px;align-items:center;font:700 27px var(--serif);letter-spacing:-1px}
+.folio,aside h2,.small,#legend,footer{font:600 12px/1.4 var(--mono);letter-spacing:1.35px;text-transform:uppercase}
+.lang{gap:3px}
+.lang button{font-size:13px;padding:5px 10px;border-radius:3px;font-weight:650}
+.lang button[aria-pressed=true],.seg[aria-pressed=true],.btn{background:var(--ink);color:var(--paper)}
+.hero{padding:21px 0 18px;gap:10px}
+h1,h2,h3,p,blockquote{margin:0}
+h1{font:normal clamp(37px,5.35vw,72px)/1.08 var(--serif);letter-spacing:-.057em}
+h1 em,.accent{color:var(--clay)}
+:lang(zh) h1{font-size:clamp(32px,4.6vw,63px);letter-spacing:-.04em;font-weight:bold}
+:lang(zh) h1 em{font-style:normal}
+.hero p{max-width:650px;margin-top:10px;font-size:16px;color:#394d4c}
+.ferry{width:29%;max-height:134px;flex:none}
+.bar{border-block:2px solid var(--ink);border-bottom-width:1px;min-height:55px;flex-wrap:wrap;gap:10px;padding:9px 0}
+#slices,#data,.answers{gap:12px;flex-wrap:wrap}
+#slices,#data{font-size:14px}
+#slices>span{font-weight:650}
+.seg{border-radius:4px;padding:5px 12px;font-weight:650;border:1px solid var(--ink)}
+.under{text-decoration:underline;text-underline-offset:4px;font-size:14px}
+#error{padding:14px;color:var(--clay)}
+#workspace{display:grid;grid-template-columns:242px minmax(0,1fr);padding:24px 0 30px;gap:32px}
+aside{border-right:1px solid var(--line);padding-right:20px}
+aside h2{margin:2px 0 14px;color:var(--muted)}
+nav{display:grid;gap:4px;max-height:580px;overflow:auto;padding:4px;margin:-4px}
+nav button{display:flex;align-items:center;gap:14px;text-align:left;width:100%;font:600 18px/1.25 var(--serif);padding:14px 10px;border-bottom:1px solid var(--line);overflow-wrap:anywhere}
+nav button[aria-pressed=true]{color:var(--paper);background:var(--green);border-color:var(--green);border-radius:3px}
+nav button i,.letter{font:500 13px/1 var(--mono);color:var(--clay)}
+nav button[aria-pressed=true] i{color:inherit}
+#rule,.note,#foot{color:var(--muted);font-size:14px;line-height:1.6}
+#rule{padding:16px 2px;max-width:32ch}
+#headline h2,.hold h2{font:600 clamp(23px,2.65vw,33px)/1.2 var(--serif);letter-spacing:-.025em;overflow-wrap:anywhere}
+.across{gap:10px;align-items:baseline}
+.status{border:1px solid currentColor;border-radius:3px;font:700 13px/1.25 system-ui,sans-serif;white-space:nowrap;padding:5px 10px;color:var(--clay);background:#fbe9db}
+.status.meets{color:var(--green);background:#e3eee4}
+.status.ask,.status.unresolved{background:#f8edcb;color:#735307}
+#headline p{margin:8px 0 13px;max-width:75ch}
+#ask:not(:empty),.hold{padding:15px 18px;margin-bottom:15px;border-left:3px solid #ae811d;background:#f7edcf}
+#ask .question{font-size:17px;font-weight:600;margin:6px 0}
+.answers{margin-top:9px}
+.btn{padding:8px 14px;border-radius:4px;font-size:14px;font-weight:600}
+button.btn:hover{background:var(--green);color:white}
+#legend{border-top:1px solid var(--line);padding:12px 0 9px;flex-wrap:wrap;gap:7px;color:var(--muted)}
+#legend strong{font-size:16px;color:var(--ink)}
+#map{position:relative;max-height:470px;overflow:auto;isolation:isolate}
+.board{position:relative;display:grid;grid-template-columns:36% 1fr 31%}
+.rList,.gList{display:grid;align-items:center}
+.wires{width:100%;height:100%;position:absolute;inset:0;z-index:-1}
+.outlet,.origin{border-radius:4px;padding:0 9px;display:flex;align-items:center;gap:10px;min-height:38px;line-height:1.25;overflow-wrap:anywhere;position:relative;margin:3px 1px;font-weight:600}
+.outlet{background:#fcf9ef;border:1px solid #cccbbf;text-align:left;justify-content:flex-start;width:calc(100% - 7px);font:600 16px/1.15 var(--serif)}
+.outlet[aria-pressed=true]{background:#f4e1cd;border-color:var(--clay)}
+.outlet[aria-pressed=true] .letter{background:var(--clay);color:white}
+.outlet:focus-visible{outline-offset:-3px}
+.letter{padding:3px 4px;min-width:20px;text-align:center;text-transform:uppercase}
+.origin{font-size:14px;background:#e2ece2;border:1px solid var(--green);color:#084c42;margin-left:5px;padding:5px 9px}
+.origin.neg{color:var(--clay);border-color:currentColor;background:#fae6d8}
+.origin.unknown{color:#654e16;background:#f8edcb;border-color:#86723b}
+.origin b{font:700 18px/1 var(--mono)}
+.origin span{overflow-wrap:anywhere;min-width:0}
+#detail{padding:15px 0 0}
+#detail h3,#proof h3{font:600 18px/1.25 var(--serif)}
+#detail h3{padding-bottom:5px}
+.route{font-size:15px;color:var(--green);font-weight:600;overflow-wrap:anywhere}
+blockquote{font:normal 17px/1.5 var(--serif);border-left:2px solid var(--clay);padding:0 0 0 14px;margin:10px 0;overflow-wrap:anywhere}
+code,pre{font:13px/1.5 var(--mono);overflow-wrap:anywhere;white-space:pre-wrap}
+#evidence{border-block:1px solid var(--ink)}
+summary{cursor:pointer;padding:13px 0;font-weight:650}
+#proof{padding-bottom:18px}
+#proof p{margin:4px 0 10px}
+pre{background:var(--soft);padding:14px;max-height:275px;overflow:auto}
+.hold h2,.hold p,.hold ul{margin:8px 0 14px}
+footer{padding:14px 0 26px;gap:20px}
+#foot{font-family:system-ui,sans-serif;letter-spacing:normal;text-transform:none;font-weight:400}
+footer span:last-child{flex:none}
+@media(max-width:920px){
+  .wrap{padding:0 22px}#workspace{gap:20px;grid-template-columns:195px minmax(0,1fr)}
+  aside{padding-right:12px}nav button{font-size:17px;padding:12px 8px;gap:9px}
+  .outlet{font-size:14px;gap:4px;padding:0 5px}.origin{font-size:13px;gap:5px}
+  .board{grid-template-columns:39% 1fr 35%}.across{flex-wrap:wrap}
+}
+@media(max-width:715px){
+  .wrap{padding:0 16px}.mast{padding:10px 0}.brand{font-size:24px}.folio,.ferry,footer span:last-child{display:none}
+  h1{font-size:clamp(29px,8.6vw,43px)}.hero{padding:15px 0}.hero p{font-size:15px}
+  #workspace{display:block;padding:13px 0 20px}aside{border:0;padding:0 0 16px}aside h2{display:none}
+  nav{grid-template-columns:repeat(3,minmax(0,1fr));max-height:175px;gap:5px}
+  nav button{padding:9px 5px;gap:6px;font-size:15px;justify-content:center}
+  nav button i{font-size:11px}#rule{max-width:none;padding:9px 0 0;font-size:13px}#slices,#data{gap:8px;font-size:13px}
+  .under{font-size:13px}.seg{padding:5px 8px}.board{grid-template-columns:43% 1fr 35%}
+  .outlet{font-size:13px}.origin{font-size:12px;padding:4px;gap:3px}
+  .letter{min-width:14px;padding:2px;font-size:11px}#detail blockquote{font-size:16px}
+  #legend{font-size:11px;letter-spacing:0}#legend strong{font-size:14px}
+  .across{align-items:center}.status{font-size:12px}
+  #ask:not(:empty),.hold{padding:10px 12px}#ask .question{font-size:16px}
+}
+@media(max-width:395px){nav button i{display:none}.outlet{gap:2px;padding:3px}.lang button{padding:4px 8px}}
+@media print{.bar,.lang,.btn{display:none}.wrap{padding:0}.outlet,.origin{break-inside:avoid}#map{max-height:none}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="mast">
+      <span class="brand"><svg width="34" height="32" viewBox="0 0 34 32" aria-hidden="true">
+        <circle cx="17" cy="13" r="9" fill="#c74b2a"/>
+        <path d="M1 17H33M2 21H23M10 25H32M4 29H18" stroke="#17443e" stroke-width="2.2"/>
+      </svg>Harborwatch</span>
+      <span class="folio" id="folio"></span>
+      <div class="lang"><button id="en" lang="en">EN</button><button id="zh" lang="zh">中文</button></div>
+    </div>
+    <div class="hero">
+      <div>
+        <h1 id="title"></h1>
+        <p id="deck"></p>
+      </div>
+      <svg class="ferry" viewBox="0 0 342 132" aria-hidden="true" fill="none">
+        <defs>
+          <pattern id="ripple" width="4.5" height="4.5" patternUnits="userSpaceOnUse">
+            <path d="M0 0L5 5" stroke="#155046" stroke-width=".85"/>
+          </pattern>
+          <pattern id="portholes" width="13" height="12" patternUnits="userSpaceOnUse"><path d="M2 2H10V10H2Z" fill="#143c39"/></pattern>
+        </defs>
+        <circle cx="255" cy="60" r="51" fill="#df6640"/>
+        <path d="M13 97L52 77L84 80L136 56L181 79L207 76L212 98M238 91L308 62L346 70V99H238" fill="url(#ripple)"/>
+        <g stroke="#173f3d" stroke-width="1.65" stroke-linejoin="round">
+          <path d="M28 98H323M47 100H294"/>
+          <path d="M53 77H264L240 101H83L69 93Z" fill="#173f3d"/>
+          <path d="M82 77V57H218L228 77M118 57V39H190L200 56" fill="#fbf6e8"/>
+          <path d="M108 39H198M75 56H228M149 39V11M142 21H156M169 39V25M94 56V35H106V56M115 57L105 41"/>
+          <path d="M94 45V34H106V45ZM149 12L129 15L149 19Z" fill="#c34a2a"/>
+          <path fill="url(#portholes)" stroke="none" d="M89 61H216V72H89ZM125 45H189V54H125Z"/>
+          <path d="M75 83H248" stroke="#faf5e8" stroke-width="2"/>
+          <path d="M61 103H280M100 109H206M69 115H132M175 115H270M300 108H316M48 113H20M151 123H191M212 121H245"/>
+          <path d="M12 28Q21 25 27 33Q32 21 44 22M48 39Q56 36 61 43Q64 33 75 33M286 22Q293 19 300 27Q305 17 314 18"/>
+        </g>
+        <path d="M104 90H246L237 98H101Z" fill="#c94e2a"/>
+        <path d="M66 93L92 95L104 100H40L15 93L48 96L40 91Z" fill="#fbf6e8"/>
+        <path d="M25 96H84M49 92L94 96M45 100H100M32 105H66" stroke="#173f3d" stroke-width="1.45"/>
+      </svg>
+    </div>
+  </header>
+  <main>
+    <div class="bar">
+      <div id="slices"></div>
+      <div id="data"><button class="under" id="load"></button><input hidden type="file" accept=".json,application/json" id="input"><button id="sample" class="under" hidden></button></div>
+    </div>
+    <p role="alert" hidden id="error"></p>
+    <div id="workspace">
+      <aside><h2 id="desk"></h2><nav id="claims"></nav><p id="rule"></p></aside>
+      <article>
+        <div aria-live="polite" id="headline"></div>
+        <div id="ask"></div>
+        <div id="legend"></div>
+        <div id="map"></div>
+        <div id="detail"></div>
+      </article>
+    </div>
+    <details id="evidence"><summary id="proofTitle"></summary><section id="proof"></section></details>
+  </main>
+  <footer><span id="foot"></span><span>Harborwatch &nbsp; / &nbsp; 01</span></footer>
+</div>
+<script>
+'use strict';
+const {sample,proof}={"sample":{"format":"bylines/1","title":"The first crossing","policy":"Count named acquisition groups once per claim. Two supporting groups and no opposition are required. Resolve missing links before clearing a claim.","scope":"A fictional newsroom exercise. Each record covers the same crossing. Group labels are editorial assumptions about shared acquisition. They do not certify factual accuracy or statistical independence.","threshold":2,"claims":{"departure":"The ferry left at 06:40.","bicycles":"Twelve bicycles were on board.","bell":"The ship's bell rang twice.","flag":"A red flag flew at the stern.","ticket":"The first passenger held a paper ticket.","kayak":"A kayak crossed behind the ferry."},"origins":{"camera":["pier","Still from the pier camera"],"crop":["pier","Crop of the same pier frame"],"gate":["counter","Gate attendant’s tally"],"deck":["deck","Deckhand’s notebook"],"hill":["hill","Hill observer’s field notes"],"mic":["studio","Raw sound from the radio crew"],"miccopy":["studio","Replay of the radio recording"],"dock":["dock","Dockworker’s recollection"],"rower":["rower","Rower’s own observation"]},"questions":{"credit":["Where did Dock Radio obtain the sound?","Station replay","Dockworker on site"],"tape":["Which source did Evening Post consult about the bells?","Station replay","Deckhand’s notes"],"cropper":["Which copy did Buoy Weekly use?","Wide shot","Detail"],"byline":["Which reporter was on the water?","Evening Post","Ferry Review"]},"reports":[{"id":"a","name":"Anchor Wire","text":"We timed the departure from the clock on a pier-camera still. The gate attendant counted a dozen bikes. Our microphone caught two bells. The flag looks red. Buoy Weekly supplied the ticket detail.","links":{"departure":"+camera","bicycles":"+gate","bell":"+mic","flag":"+camera","ticket":"=b"}},{"id":"b","name":"Buoy Weekly","text":"The desk saw a copy of the pier photo stamped 06:40. We ran Anchor’s bike count, their recording and their description of a paper ticket. Our photo editor marked the flag red.","links":{"departure":["cropper","+camera","+crop"],"bicycles":"=a","bell":"+miccopy","flag":"+crop","ticket":"=a"}},{"id":"c","name":"Channel News","text":"Time and bells from Buoy. Our deckhand counted twelve bikes but says the stern flag was blue. The ticket line came from Anchor.","links":{"departure":"=b","bicycles":"+deck","bell":"=b","flag":"-deck","ticket":"=a"}},{"id":"d","name":"Dock Radio","text":"We relayed Channel’s departure time and bicycle count. The clip of two bells has lost its credit. It came from the station or a dockworker. Our account of the blue flag came from Channel.","links":{"departure":"=c","bicycles":"=c","bell":["credit","+miccopy","+dock"],"flag":"=c"}},{"id":"e","name":"Evening Post","text":"Time from Dock Radio. Our hill correspondent also counted twelve bicycles and saw a red flag. The two-bell item was from the radio crew or the deckhand. One of our two pooled reporters saw a kayak from the water, the other from the hill. Their credits were swapped together.","links":{"departure":"=d","bicycles":"+hill","bell":["tape","+mic","+deck"],"flag":"+hill","kayak":["byline","+rower","+hill"]}},{"id":"f","name":"Ferry Review","text":"We printed the 06:40 detail from Evening Post, the dozen bikes from Buoy and the two bells from Dock. The pooled kayak account uses the other reporter’s vantage point. Our ticket reference has no attribution.","links":{"departure":"=e","bicycles":"=b","bell":["credit","+miccopy","+dock"],"ticket":"?","kayak":["byline","+hill","+rower"]}}]},"proof":{"full":{"records":[{"id":"a","objectId":"sha256-28a622f8dfa0e353d361c1e5326602aaf67da92a6819916e507ebd95c278b1c2","start":0,"end":632},{"id":"d","objectId":"sha256-3ff756cb4a090662c94177802b18861a033395ddeeaebcdc074ebbd81f00636a","start":0,"end":612},{"id":"f","objectId":"sha256-44e7e3b7af08683b07219b830bc0e122be32983de7433918555c8e28d770360c","start":0,"end":695},{"id":"index","objectId":"sha256-5a77225f67baab64683a52f0259f390b45f622d580057e6a775bd49d9957109b","start":0,"end":2649},{"id":"e","objectId":"sha256-72398ebae42d30e99d7626a1605798ddb7db93f119ee0e15b075358f93cc43e0","start":0,"end":822},{"id":"b","objectId":"sha256-b6cd0018f87df5c8bedce1f337b54b0ce54486de84d52abccdaaf3fe734d300d","start":0,"end":613},{"id":"c","objectId":"sha256-ec7f448f842ab41f41a929fc10d63998048a038ea0776c8199a54bea01e93777","start":0,"end":487}],"verify":{"ok":true,"version":"knolo-receipt-bundle-v1","type":"openclaw-knolo-query-v1","receiptId":"qr_a7e24375d7af462c9646be11","byteSha256":"2eecb170d18e342b9683a89d24ed5d05db3d6ab9df6a7ab3e20608de1e590e92","stateRoot":"sha256-5760f6d3b03cba04ac92d6f5b39df0ea6d739b8cb14243786a5a7b28de7965e7","principal":"box:reader","redactedCaller":true,"integrity":"record-and-replay","decision":"allow"},"cite":{"version":"knolo-verified-answer-v1","bundleSha256":"sha256-ef13849cb8a29123a8fd6dc021112b8a20d01308025a532e06bfa217ee02c882","pack":{"byteSha256":"2eecb170d18e342b9683a89d24ed5d05db3d6ab9df6a7ab3e20608de1e590e92","stateRoot":"sha256-5760f6d3b03cba04ac92d6f5b39df0ea6d739b8cb14243786a5a7b28de7965e7"}}},"partial":{"records":[{"id":"a","objectId":"sha256-28a622f8dfa0e353d361c1e5326602aaf67da92a6819916e507ebd95c278b1c2","start":0,"end":632},{"id":"d","objectId":"sha256-3ff756cb4a090662c94177802b18861a033395ddeeaebcdc074ebbd81f00636a","start":0,"end":612},{"id":"f","objectId":"sha256-44e7e3b7af08683b07219b830bc0e122be32983de7433918555c8e28d770360c","start":0,"end":695}],"verify":{"ok":true,"version":"knolo-receipt-bundle-v1","type":"openclaw-knolo-query-v1","receiptId":"qr_8d5b192f160c4e15aa6ee0ed","byteSha256":"2eecb170d18e342b9683a89d24ed5d05db3d6ab9df6a7ab3e20608de1e590e92","stateRoot":"sha256-5760f6d3b03cba04ac92d6f5b39df0ea6d739b8cb14243786a5a7b28de7965e7","principal":"box:reader","redactedCaller":true,"integrity":"record-and-replay","decision":"allow"},"cite":{"version":"knolo-verified-answer-v1","bundleSha256":"sha256-f77cd2c223478fbb3a92f4686b70c57541b4003c7f9c918faab2f76b534d6ab5","pack":{"byteSha256":"2eecb170d18e342b9683a89d24ed5d05db3d6ab9df6a7ab3e20608de1e590e92","stateRoot":"sha256-5760f6d3b03cba04ac92d6f5b39df0ea6d739b8cb14243786a5a7b28de7965e7"}}}}};
+// A byline is a reporting path. Only a terminal observation can contribute a group.
+const keys = Object.keys;
+const entries = Object.entries;
+const unique = items => [...new Set(items)].sort();
+const id = /^[a-z][a-z0-9_]{0,35}$/;
+const safe = key => typeof key === 'string' && id.test(key) && !Object.hasOwn(Object.prototype, key);
+const sentence = s => typeof s === 'string' && !!s.trim() && !/[\u0000-\u001f]/.test(s);
+const reserved = /^(index|nul|aux|con|prn|lpt[1-9]|com[1-9])$/;
+const record = v => v !== null && typeof v === 'object' && !Array.isArray(v);
+function need(ok, message) {
+  if (!ok) throw new Error(message);
+}
+function table(obj, max, name) {
+  need(record(obj) && keys(obj).length <= max && keys(obj).every(safe), 'Invalid ' + name);
+}
+
+function validate(p) {
+  need(p?.format === 'bylines/1', 'Expected bylines/1');
+  need([p.title, p.policy, p.scope].every(sentence), 'Missing packet description');
+  need(Number.isSafeInteger(p.threshold) && p.threshold >= 1, 'Invalid threshold');
+  table(p.claims, 32, 'claim table');
+  need(keys(p.claims).length && Object.values(p.claims).every(sentence), 'Missing claims');
+  table(p.questions, 8, 'question table (at most eight binary questions)');
+  for (const labels of Object.values(p.questions)) {
+    need(Array.isArray(labels) && labels.length === 3 && labels.every(sentence) &&
+      labels[1] !== labels[2], 'Invalid question or answers');
+  }
+  table(p.origins, 256, 'observations');
+  for (const item of Object.values(p.origins)) {
+    need(Array.isArray(item) && item.length === 2 && safe(item[0]) && sentence(item[1]), 'Invalid origin');
+  }
+  need(Array.isArray(p.reports) && p.reports.length >= 1 && p.reports.length <= 128, 'Expected 1–128 reports');
+  const ids = new Set();
+  for (const report of p.reports) {
+    need(record(report) && safe(report.id) && !reserved.test(report.id) && !ids.has(report.id) &&
+      [report.name, report.text].every(sentence), 'Invalid or duplicate report');
+    ids.add(report.id);
+    table(report.links, 32, 'links');
+    for (const [claim, edge] of entries(report.links)) {
+      need(Object.hasOwn(p.claims, claim), 'Unknown claim ' + claim);
+      if (Array.isArray(edge)) {
+        need(edge.length === 3 && typeof edge[0] === 'string' && Object.hasOwn(p.questions, edge[0]), 'Invalid conditional');
+      }
+      for (const e of Array.isArray(edge) ? edge.slice(1) : [edge]) {
+        if (e === '?') continue;
+        need(typeof e === 'string' && /^[=+-]/.test(e) && safe(e.slice(1)), 'Invalid source link');
+        if (e[0] !== '=') need(Object.hasOwn(p.origins, e.slice(1)), 'Unknown origin ' + e.slice(1));
+      }
+    }
+  }
+  return p;
+}
+
+// References carry the stance of their upstream observation for THIS claim only.
+function trace(origin, claim, reports, groups, choices) {
+  const path = [], seen = new Set();
+  for (let cursor = origin; ; ) {
+    path.push(cursor);
+    if (seen.has(cursor)) return { path, issue: 'cycle' };
+    seen.add(cursor);
+    const link = reports.get(cursor)?.links[claim];
+    if (!link) return { path, issue: 'missing reference' };
+    const edge = Array.isArray(link) ? link[1 + choices[link[0]]] : link;
+    if (edge === '?') return { path, issue: 'unattributed' };
+    if (edge[0] === '=') { cursor = edge.slice(1); continue; }
+    const source = edge.slice(1);
+    return { path, source, group: groups[source][0], stance: edge[0] };
+  }
+}
+
+function evaluate(p, claim, reports, choices) {
+  const paths = p.reports.filter(r => Object.hasOwn(r.links, claim))
+    .map(r => trace(r.id, claim, reports, p.origins, choices));
+  const collect = sign => unique(paths.filter(t => t.stance === sign).map(t => t.group));
+  const support = collect('+'), oppose = collect('-');
+  let verdict = 'short';
+  if (oppose.length) verdict = 'disputed';
+  else if (paths.length === 0 || paths.some(t => t.issue)) verdict = 'unresolved';
+  else if (support.length >= p.threshold) verdict = 'meets';
+  return { choices, paths, support, oppose, verdict };
+}
+
+// Find the adaptive decision tree with the smallest worst-case number of calls.
+// A single answer restricts every edge sharing its question, even across outlets.
+function plan(worlds, free, memo) {
+  const verdict = worlds[0].verdict;
+  if (worlds.every(w => w.verdict === verdict)) return { verdict, cost: 0 };
+  const signature = worlds.map(w => w.index).join(',');
+  if (memo.has(signature)) return memo.get(signature);
+  let best;
+  for (const q of free) {
+    const rest = free.filter(k => k !== q);
+    const branches = [0, 1].map(x => plan(worlds.filter(w => w.choices[q] === x), rest, memo));
+    const cost = 1 + Math.max(...branches.map(b => b.cost));
+    if (!best || cost < best.cost) best = { question: q, cost, branches };
+  }
+  memo.set(signature, best);
+  return best;
+}
+
+function analyze(input, claim, given = {}) {
+  const p = validate(input);
+  need(typeof claim === 'string' && Object.hasOwn(p.claims, claim), 'Unknown claim');
+  table(given, 8, 'answers');
+  for (const [q, v] of entries(given)) {
+    need(Object.hasOwn(p.questions, q) && (v === 0 || v === 1), 'Unknown question or invalid answer');
+  }
+  const reports = new Map(p.reports.map(row => [row.id, row]));
+  const used = unique(p.reports.map(r => r.links[claim]).filter(Array.isArray).map(e => e[0]));
+  const free = used.filter(k => !Object.hasOwn(given, k));
+  const worlds = Array.from({length: 2 ** free.length}, (_, index) => {
+    const choices = { ...given };
+    free.forEach((k, bit) => { choices[k] = (index >> bit) & 1; });
+    return { index, ...evaluate(p, claim, reports, choices) };
+  });
+  const counts = worlds.map(w => w.support.length);
+  const next = plan(worlds, free, new Map());
+  // A single row per attainable support count and decision, with an explicit witness.
+  const examples = worlds.filter((w, i) => worlds.findIndex(u =>
+    w.support.length === u.support.length && w.verdict === u.verdict) === i);
+  return { claim, reports: worlds[0].paths.length, worlds: worlds.length,
+    min: Math.min(...counts), max: Math.max(...counts),
+    counts: [...new Set(counts)].sort((a,b) => a-b),
+    verdict: next.verdict ?? 'ask', plan: next, examples, used };
+}
+
+function summary(p) {
+  return keys(p.claims).map(key => {
+    const { claim, reports, worlds, counts, verdict, plan } = analyze(p, key);
+    return { claim, reports, worlds, counts, verdict, calls: plan.cost, first: plan.question ?? null };
+  });
+}
+
+// Offline reader. Only the sample can display the two recorded retrievals.
+// Imported JSON is treated as untrusted plain data and never put in storage.
+const byId = id => document.getElementById(id);
+const esc = text => String(text).replace(/[&<>"']/g, c => ({
+  '&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;', "'":'&#39;'
+})[c]);
+const put = (id, words) => { byId(id).textContent = words; };
+const html = (id, content) => { byId(id).innerHTML = content; };
+let zh = /^zh/i.test(navigator.language);
+const t = (en,cn) => zh ? cn : en;
+let packet = sample, which = 'departure', slice = 'full', answers = {}, selected = '';
+const shared = () => packet === sample;
+const ordinal = i => String(i+1).padStart(2,'0');
+const press = v => ' aria-pressed="' + Boolean(v) + '"';
+const captions = () => ({
+  departure: t('Departure','出发时间'), bicycles: t('Bicycles','自行车'),
+  bell: t('Two bells','两次鸣钟'), flag:t('Flag color','旗帜颜色'),
+  ticket: t('Paper ticket','纸质船票'), kayak:t('Kayak','皮划艇')
+});
+const titles = {
+  departure:'渡轮在 06:40 离港。', bicycles:'船上共载有 12 辆自行车。', bell:'船钟响了两次。',
+  flag:'船尾悬挂着一面红旗。', ticket:'第一名乘客手持纸质船票。', kayak:'一艘皮划艇从渡轮后方驶过。'
+};
+const heads = () => ({
+  short:t('Below threshold','来源不足'),ask:t('Ask first','需要追问'),meets:t('Meets rule','达到门槛'),
+  disputed:t('Conflicting reports','有反证'),unresolved:t('Unresolved','线索中断')
+});
+const problem = item => ({
+  cycle:t('Circular credit','循环引用'), unattributed:t('No credit','未署来源'),
+  'missing reference':t('Missing link','引用缺失')
+})[item];
+const groups = () => ({
+  pier:t('Pier camera','码头相机'),counter:t('Gate tally','登船口计数'),hill:t('Hill observer','山上观察员'),
+  deck:t('Deckhand','甲板水手'),studio:t('Radio crew','电台录音'),dock:t('Dockworker','码头工人'),
+  rower:t('Rower','划船者')
+});
+const explanations = {
+  departure:['A full frame and its crop share one shutter click. Follow the last outlet back through the chain.',
+    '整图和裁剪图都来自同一次快门。点选最后一家媒体，可以一路追溯到原图。'],
+  bicycles:['The gate, the deck and the hill each supply a count. The same six outlets now reach three groups.',
+    '登船口、甲板和山上各有一人计数。同样六家媒体，这次有三组来源。'],
+  bell:['Radio replays add no new group. Try the two possible credits and see when the desk can stop asking.',
+    '电台重播不会增加新来源。试选两种可能的署名，看看什么时候可以停止追问。'],
+  flag:['Two groups say red. The deckhand says blue. One explicit objection blocks clearance under this rule.',
+    '两组来源说是红色，甲板水手却说是蓝色。按编辑部规则，只要有反证就不能直接通过。'],
+  ticket:['Two outlets credit each other. A third repeats the loop. The fourth gives no source.',
+    '两家媒体相互引用，第三家引用了这个循环，第四家没有注明出处。'],
+  kayak:['Two credits move together. Swapping the names cannot erase either vantage point, so no call is needed.',
+    '两个署名必须一起交换。无论谁在水面、谁在山上，两个观察点始终都在，无需追问。']
+};
+const sourceName = key => shared() && zh ? ({
+  camera:'码头相机原图',crop:'同一张码头照片的裁剪图',gate:'登船口工作人员的统计',deck:'甲板水手的笔记',
+  hill:'山上观察员的记录',mic:'电台原始录音',miccopy:'电台录音的重播',dock:'码头工人的回忆',rower:'划船者亲眼所见'
+})[key] : packet.origins[key][1];
+function question(q) {
+  if (shared() && zh) return ({
+    credit:['Dock Radio 的声音来自哪里？','电台重播','现场的码头工人'],
+    tape:['Evening Post 的钟声消息来自哪里？','电台重播','甲板水手的笔记'],
+    cropper:['Buoy Weekly 用了哪张照片？','原图','局部裁剪'],
+    byline:['谁在水上？','Evening Post','Ferry Review']
+  })[q];
+  return packet.questions[q];
+}
+const outlet = id => packet.reports.find(r => r.id === id)?.name ?? id;
+const shortName = id => id === 'index' ? t('Desk index','编辑部索引') : outlet(id);
+function renderMast() {
+  document.documentElement.lang = zh ? 'zh-CN' : 'en';
+  byId('zh').setAttribute('aria-pressed',String(zh));
+  byId('en').setAttribute('aria-pressed',String(!zh));
+  put('folio',t('The source desk   /   Issue 01','来源核查台   /   第 01 期'));
+  html('title',shared() ? t('Six bylines, <em>one camera.</em>','六篇报道，<em>一台相机。</em>') : esc(packet.title));
+  put('deck',shared() ? t('How many sources do six stories really have? Switch claims to follow the reporting on one fictional ferry crossing.',
+    '六篇报道到底有几个来源？切换说法，看看这趟虚构渡轮的消息最初来自哪里。') : packet.scope);
+  put('load',t('Open local JSON','打开本地 JSON'));
+  byId('sample').hidden = shared();
+  put('sample',t('Restore sample','恢复示例'));
+  put('foot',t('Local only. Groups reflect editorial assumptions. A verified receipt cannot establish whether a story is true.',
+    '仅在本机运行。来源分组取决于编辑判断。核验收据无法证明报道属实。'));
+  html('slices',shared() ? '<span>'+t('Retrieved records','已检索记录')+'</span>' +
+    ['partial','full'].map(k => '<button class="seg" data-slice="'+k+'"'+press(k===slice)+'>'+
+      (k==='partial' ? t('3 of 7','3 / 7 条') : t('All 7','全部 7 条')) +'</button>').join('') :
+    '<span class="accent">'+t('Local input · no receipt','本地输入 · 没有核验收据')+'</span>');
+}
+function renderProof() {
+  put('proofTitle',shared() ? t('Inspect recorded Knolo evidence','查看 Knolo 检索凭据') :
+    t('About this local input','关于本地资料'));
+  if (!shared()) {
+    put('proof',t('This file stays in this tab. The sample receipts do not cover your data. Reload to clear it.',
+      '此文件只在当前页面使用。示例收据不适用于你的数据。刷新即可清除。'));
+    return;
+  }
+  const {records,verify,cite} = proof[slice];
+  const intro = t('These are saved CLI outputs for the selected retrieval. The browser illustrates the decisions offline. Run npm run verify in the repository for an independent replay.',
+    '下方为当时检索保存的命令行输出。此页面离线演示判断过程。要独立重新核验，请在项目目录运行 npm run verify。');
+  html('proof','<p>'+intro+'</p><h3>'+t('Objects returned','返回的记录')+'</h3><pre>'+
+    esc(records.map(r => shortName(r.id)+'   '+r.objectId).join('\n'))+'</pre>' +
+    [['verify',verify],['cite',cite]].map(([key, data]) =>
+      '<h3>knolo receipt '+key+'</h3><pre>'+esc(JSON.stringify(data,null,2))+'</pre>').join(''));
+}
+function hold() {
+  byId('claims').innerHTML = '';
+  put('rule',t('A complete roster is required before evaluating any claim.','必须获得完整清单，才能逐条判断。'));
+  put('desk',t('Awaiting sources','等待补充资料'));
+  for (const id of ['ask','legend','map','detail']) html(id,'');
+  html('headline','<div class="hold"><div class="small">'+t('Verified query · 3 records','检索核验通过 · 3 条记录')+
+    '</div><h2>'+t('Stop here. The desk index is missing.','暂不判断。缺少编辑部索引。')+'</h2><p>'+
+    t('The receipt checks out. These are the only reports returned. We cannot check for omissions or opposing accounts until we have the roster.',
+    '收据核验通过，但本次只返回了以下报道。没有完整清单，就无法排除遗漏或反证。')+'</p><ul>'+
+    proof.partial.records.map(r=>'<li>'+esc(shortName(r.id))+' &nbsp; <code>'+r.objectId.slice(0,17)+'…</code></li>').join('')+
+    '</ul><button class="btn" data-slice="full">'+t('Retrieve all 7','查看全部 7 条')+' →</button></div>');
+}
+function renderQuestion(info) {
+  let content = '';
+  if (Object.keys(answers).length) {
+    content += '<div class="across"><div class="note">'+ t('Assumed answers','假设回答')+' · '+
+      entries(answers).map(([q,v])=>esc(question(q)[v+1])).join(' / ')+'</div>'+
+      '<button class="under" id="restart">'+t('Reset','重置')+'</button></div>';
+  }
+  if (info.plan.question) {
+    const [prompt,a,b] = question(info.plan.question);
+    content += '<div class="question">'+esc(prompt)+'</div><div class="note">'+
+      t('Try a reply. Maximum calls remaining under this plan','试选一个回答。此方案最多还需追问')+
+      ' · '+ info.plan.cost + '</div><div class="answers">'+
+      [a,b].map((s,i)=>'<button class="btn" data-reply="'+i+'">'+esc(s)+'</button>').join('')+'</div>';
+  } else if (entries(answers).length) {
+    content += '<p>'+ t('The decision holds for every remaining possibility.','无论其余问题如何回答，结论都相同。')+'</p>';
+  }
+  html('ask',content);
+}
+let drawing = [];
+function wires() {
+  const svg = byId('wires');
+  if (!svg) return;
+  const root = svg.getBoundingClientRect();
+  svg.replaceChildren();
+  for (const [link,group] of drawing) {
+    const row = byId('out-'+link.path[0]).getBoundingClientRect();
+    const end = byId('group-'+group).getBoundingClientRect();
+    const x1 = row.right-root.left, x2 = end.left-root.left;
+    const y1 = row.top+row.height/2-root.top, y2=end.top+end.height/2-root.top;
+    const mid = (x1+x2)*0.5;
+    const focus = selected === link.path[0];
+    const path = document.createElementNS('http://www.w3.org/2000/svg','path');
+    path.setAttribute('d','M'+x1+','+y1+' C'+mid+','+y1+' '+mid+','+y2+' '+x2+','+y2);
+    path.setAttribute('fill','none');
+    path.setAttribute('stroke',focus ? '#b43d21' : link.issue ? '#837346' : link.stance==='-' ? '#b43d21' : '#437e70');
+    path.setAttribute('stroke-width',focus ? '3' : '1.5');
+    path.setAttribute('opacity',focus ? '1' : '0.68');
+    if (link.issue || link.stance === '-') path.setAttribute('stroke-dasharray','5 4');
+    svg.append(path);
+  }
+}
+const boardSize = new ResizeObserver(wires);
+function showMap(world) {
+  const rows = world.paths;
+  if (!rows.length) {
+    html('map','<p>'+t('No outlet covers this claim.','没有媒体报道这一项。')+'</p>');
+    html('detail','');
+    return;
+  }
+  const row = rows.find(r=>r.path[0] === selected) ?? rows[0];
+  selected = row.path[0];
+  const dest = [];
+  drawing = rows.map(r=>{
+    let i = dest.findIndex(x=>x.stance===r.stance && x.group===r.group && x.issue===r.issue);
+    if (i === -1) i = dest.push(r)-1;
+    return [r,i];
+  });
+  const left = rows.map(r => {
+    const id = r.path[0], label = packet.reports.findIndex(rep => rep.id === id);
+    return '<button class="outlet" id="out-'+id+'" data-pick="'+id+'"'+press(id===selected)+'>'+
+      '<span class="letter">'+(shared()?id:ordinal(label))+'</span><span>'+esc(outlet(id))+'</span></button>';
+  }).join('');
+  const right = dest.map((x,i)=>{
+    const label = x.issue ? problem(x.issue) : shared() ? groups()[x.group] : x.group;
+    const c = x.issue ? 'unknown' : x.stance==='-' ? 'neg' : 'pos';
+    return '<div id="group-'+i+'" class="origin '+c+'"><b>'+(x.issue?'?':x.stance)+
+      '</b><span>'+esc(label)+'</span></div>';
+  }).join('');
+  html('map','<div class="board" id="board"><svg class="wires" id="wires" aria-hidden="true"></svg>'+
+    '<div class="rList">'+left+'</div><div></div><div class="gList">'+right+'</div></div>');
+  boardSize.observe(byId('board'));
+  wires();
+  const report = packet.reports.find(r => r.id === selected);
+  const receipt = shared() ? proof.full.records.find(r => r.id === selected) : null;
+  const route = row.path.map(outlet).concat(row.issue ? problem(row.issue) : sourceName(row.source));
+  const assumption = entries(world.choices).filter(([k])=>!Object.hasOwn(answers,k))
+    .map(([k,v])=>question(k)[v+1]);
+  html('detail','<div class="note">'+
+    (assumption.length ? t('Illustrated possibility','图中假设')+' · '+esc(assumption.join(' / '))+' · '+
+      t('No answer inferred.','不会写入判断。') : t('Select an outlet to inspect its path.','点选媒体查看引用路径。'))+
+    '</div><p class="route">'+esc(route.join(' → '))+'</p><blockquote>'+esc(report.text)+'</blockquote>'+
+    (receipt ? '<code>'+t('Original record','原文记录')+' · '+receipt.objectId+'</code>' : ''));
+}
+let info;
+function display() {
+  boardSize.disconnect();
+  renderMast();
+  renderProof();
+  if (slice==='partial') {
+    info = null;
+    hold();
+    return;
+  }
+  info = analyze(packet,which,answers);
+  put('desk',t('Select a claim','选择一条说法'));
+  html('claims',keys(packet.claims).map((key,i)=>'<button data-claim="'+key+'"'+press(key===which)+'><i>'+
+    ordinal(i)+'</i><span>'+esc(shared()?captions()[key]:key)+'</span></button>').join(''));
+  put('rule',t('Desk rule · At least '+packet.threshold+' supporting groups, all credits resolved and no opposition.',
+    '判断规则 · 至少有 '+packet.threshold+' 组支持来源，所有引用可追溯，且没有反证。'));
+  const heading = zh && shared() ? titles[which] : packet.claims[which];
+  const explanation = shared() ? t(...explanations[which]) : packet.policy;
+  html('headline','<div class="across"><h2>'+esc(heading)+'</h2><span class="status '+info.verdict+'">'+
+    heads()[info.verdict]+'</span></div><p>'+esc(explanation)+'</p>');
+  renderQuestion(info);
+  const count = info.counts.join(t(' or ',' / '));
+  const opposed = Math.max(...info.examples.map(x=>x.oppose.length));
+  html('legend','<span><strong>'+info.reports+'</strong> '+t('reports','篇报道')+'</span><span><strong>'+
+    count+'</strong> '+t('supporting group'+(count==='1'?'':'s'),'组支持来源')+
+    (opposed?' · <span class="accent">'+t('opposition','存在反证')+'</span>':'')+'</span>');
+  showMap(info.examples[0]);
+}
+function reset(key) {
+  which = key;
+  selected = shared() && key==='departure' ? 'f' : '';
+  answers = {};
+  slice = 'full';
+  display();
+}
+function install(data) {
+  const clean = validate(data);
+  packet = clean;
+  byId('error').hidden = true;
+  byId('evidence').open = false;
+  reset(keys(packet.claims)[0]);
+}
+document.addEventListener('click',e=>{
+  const b = e.target.closest('button');
+  if (!b) return;
+  const d = b.dataset;
+  if (b.id==='zh' || b.id==='en') { zh = b.id==='zh'; display(); }
+  else if (b.id==='sample') install(sample);
+  else if (b.id==='load') byId('input').click();
+  else if (d.claim) {
+    reset(d.claim);
+    byId('claims').querySelector('[aria-pressed=true]').focus({preventScroll:true});
+  } else if (d.pick) {
+    selected=d.pick;
+    const top = byId('map').scrollTop;
+    boardSize.disconnect();
+    showMap(info.examples[0]);
+    byId('map').scrollTop=top;
+    byId('out-'+selected).focus({preventScroll:true});
+  } else if (d.slice) {
+    slice = d.slice;
+    answers = {};
+    display();
+    byId('slices').querySelector('[aria-pressed=true]').focus({preventScroll:true});
+  } else if (d.reply !== undefined) {
+    answers[info.plan.question] = Number(d.reply);
+    display();
+    const target = byId('ask').querySelector('.btn') ?? byId('restart');
+    target?.focus({preventScroll:true});
+  } else if (b.id==='restart') reset(which);
+});
+byId('input').addEventListener('change',async event=>{
+  const [file] = event.target.files;
+  event.target.value = '';
+  if (!file) return;
+  try {
+    if (file.size>1000000) throw Error(t('File must be under 1 MB.','文件需小于 1 MB。'));
+    install(JSON.parse((await file.text()).replace(/^\uFEFF/,'')));
+  } catch (error) {
+    byId('error').hidden = false;
+    put('error',t('Cannot open that file. ','无法导入该文件。')+error.message);
+  }
+});
+reset('departure');
+
+</script>
+</body>
 </html>

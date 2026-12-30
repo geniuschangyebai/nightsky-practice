@@ -1,0 +1,70 @@
+{
+  "format": "bylines/1",
+  "title": "The first crossing",
+  "policy": "Count named acquisition groups once per claim. Two supporting groups and no opposition are required. Resolve missing links before clearing a claim.",
+  "scope": "A fictional newsroom exercise. Each record covers the same crossing. Group labels are editorial assumptions about shared acquisition. They do not certify factual accuracy or statistical independence.",
+  "threshold": 2,
+  "claims": {
+    "departure": "The ferry left at 06:40.",
+    "bicycles": "Twelve bicycles were on board.",
+    "bell": "The ship's bell rang twice.",
+    "flag": "A red flag flew at the stern.",
+    "ticket": "The first passenger held a paper ticket.",
+    "kayak": "A kayak crossed behind the ferry."
+  },
+  "origins": {
+    "camera": ["pier", "Still from the pier camera"],
+    "crop": ["pier", "Crop of the same pier frame"],
+    "gate": ["counter", "Gate attendant’s tally"],
+    "deck": ["deck", "Deckhand’s notebook"],
+    "hill": ["hill", "Hill observer’s field notes"],
+    "mic": ["studio", "Raw sound from the radio crew"],
+    "miccopy": ["studio", "Replay of the radio recording"],
+    "dock": ["dock", "Dockworker’s recollection"],
+    "rower": ["rower", "Rower’s own observation"]
+  },
+  "questions": {
+    "credit": ["Where did Dock Radio obtain the sound?", "Station replay", "Dockworker on site"],
+    "tape": ["Which source did Evening Post consult about the bells?", "Station replay", "Deckhand’s notes"],
+    "cropper": ["Which copy did Buoy Weekly use?", "Wide shot", "Detail"],
+    "byline": ["Which reporter was on the water?", "Evening Post", "Ferry Review"]
+  },
+  "reports": [
+    {
+      "id": "a",
+      "name": "Anchor Wire",
+      "text": "We timed the departure from the clock on a pier-camera still. The gate attendant counted a dozen bikes. Our microphone caught two bells. The flag looks red. Buoy Weekly supplied the ticket detail.",
+      "links": {"departure":"+camera","bicycles":"+gate","bell":"+mic","flag":"+camera","ticket":"=b"}
+    },
+    {
+      "id": "b",
+      "name": "Buoy Weekly",
+      "text": "The desk saw a copy of the pier photo stamped 06:40. We ran Anchor’s bike count, their recording and their description of a paper ticket. Our photo editor marked the flag red.",
+      "links": {"departure":["cropper","+camera","+crop"],"bicycles":"=a","bell":"+miccopy","flag":"+crop","ticket":"=a"}
+    },
+    {
+      "id": "c",
+      "name": "Channel News",
+      "text": "Time and bells from Buoy. Our deckhand counted twelve bikes but says the stern flag was blue. The ticket line came from Anchor.",
+      "links": {"departure":"=b","bicycles":"+deck","bell":"=b","flag":"-deck","ticket":"=a"}
+    },
+    {
+      "id": "d",
+      "name": "Dock Radio",
+      "text": "We relayed Channel’s departure time and bicycle count. The clip of two bells has lost its credit. It came from the station or a dockworker. Our account of the blue flag came from Channel.",
+      "links": {"departure":"=c","bicycles":"=c","bell":["credit","+miccopy","+dock"],"flag":"=c"}
+    },
+    {
+      "id": "e",
+      "name": "Evening Post",
+      "text": "Time from Dock Radio. Our hill correspondent also counted twelve bicycles and saw a red flag. The two-bell item was from the radio crew or the deckhand. One of our two pooled reporters saw a kayak from the water, the other from the hill. Their credits were swapped together.",
+      "links": {"departure":"=d","bicycles":"+hill","bell":["tape","+mic","+deck"],"flag":"+hill","kayak":["byline","+rower","+hill"]}
+    },
+    {
+      "id": "f",
+      "name": "Ferry Review",
+      "text": "We printed the 06:40 detail from Evening Post, the dozen bikes from Buoy and the two bells from Dock. The pooled kayak account uses the other reporter’s vantage point. Our ticket reference has no attribution.",
+      "links": {"departure":"=e","bicycles":"=b","bell":["credit","+miccopy","+dock"],"ticket":"?","kayak":["byline","+hill","+rower"]}
+    }
+  ]
+}

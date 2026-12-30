@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; connect-src 'none'; form-action 'none'; base-uri 'none'">
+<title>Six bylines, one camera · Harborwatch</title>
+<style>/*INSERT_CSS*/</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="mast">
+      <span class="brand"><svg width="34" height="32" viewBox="0 0 34 32" aria-hidden="true">
+        <circle cx="17" cy="13" r="9" fill="#c74b2a"/>
+        <path d="M1 17H33M2 21H23M10 25H32M4 29H18" stroke="#17443e" stroke-width="2.2"/>
+      </svg>Harborwatch</span>
+      <span class="folio" id="folio"></span>
+      <div class="lang"><button id="en" lang="en">EN</button><button id="zh" lang="zh">中文</button></div>
+    </div>
+    <div class="hero">
+      <div>
+        <h1 id="title"></h1>
+        <p id="deck"></p>
+      </div>
+      <svg class="ferry" viewBox="0 0 342 132" aria-hidden="true" fill="none">
+        <defs>
+          <pattern id="ripple" width="4.5" height="4.5" patternUnits="userSpaceOnUse">
+            <path d="M0 0L5 5" stroke="#155046" stroke-width=".85"/>
+          </pattern>
+          <pattern id="portholes" width="13" height="12" patternUnits="userSpaceOnUse"><path d="M2 2H10V10H2Z" fill="#143c39"/></pattern>
+        </defs>
+        <circle cx="255" cy="60" r="51" fill="#df6640"/>
+        <path d="M13 97L52 77L84 80L136 56L181 79L207 76L212 98M238 91L308 62L346 70V99H238" fill="url(#ripple)"/>
+        <g stroke="#173f3d" stroke-width="1.65" stroke-linejoin="round">
+          <path d="M28 98H323M47 100H294"/>
+          <path d="M53 77H264L240 101H83L69 93Z" fill="#173f3d"/>
+          <path d="M82 77V57H218L228 77M118 57V39H190L200 56" fill="#fbf6e8"/>
+          <path d="M108 39H198M75 56H228M149 39V11M142 21H156M169 39V25M94 56V35H106V56M115 57L105 41"/>
+          <path d="M94 45V34H106V45ZM149 12L129 15L149 19Z" fill="#c34a2a"/>
+          <path fill="url(#portholes)" stroke="none" d="M89 61H216V72H89ZM125 45H189V54H125Z"/>
+          <path d="M75 83H248" stroke="#faf5e8" stroke-width="2"/>
+          <path d="M61 103H280M100 109H206M69 115H132M175 115H270M300 108H316M48 113H20M151 123H191M212 121H245"/>
+          <path d="M12 28Q21 25 27 33Q32 21 44 22M48 39Q56 36 61 43Q64 33 75 33M286 22Q293 19 300 27Q305 17 314 18"/>
+        </g>
+        <path d="M104 90H246L237 98H101Z" fill="#c94e2a"/>
+        <path d="M66 93L92 95L104 100H40L15 93L48 96L40 91Z" fill="#fbf6e8"/>
+        <path d="M25 96H84M49 92L94 96M45 100H100M32 105H66" stroke="#173f3d" stroke-width="1.45"/>
+      </svg>
+    </div>
+  </header>
+  <main>
+    <div class="bar">
+      <div id="slices"></div>
+      <div id="data"><button class="under" id="load"></button><input hidden type="file" accept=".json,application/json" id="input"><button id="sample" class="under" hidden></button></div>
+    </div>
+    <p role="alert" hidden id="error"></p>
+    <div id="workspace">
+      <aside><h2 id="desk"></h2><nav id="claims"></nav><p id="rule"></p></aside>
+      <article>
+        <div aria-live="polite" id="headline"></div>
+        <div id="ask"></div>
+        <div id="legend"></div>
+        <div id="map"></div>
+        <div id="detail"></div>
+      </article>
+    </div>
+    <details id="evidence"><summary id="proofTitle"></summary><section id="proof"></section></details>
+  </main>
+  <footer><span id="foot"></span><span>Harborwatch &nbsp; / &nbsp; 01</span></footer>
+</div>
+<script>
+'use strict';
+// INSERT_DATA
+// INSERT_ENGINE
+// INSERT_DESK
+</script>
+</body>
+</html>

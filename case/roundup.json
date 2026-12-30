@@ -1,0 +1,25 @@
+{
+  "format": "bylines/1",
+  "title": "Three articles about the same sale",
+  "scope": "Fictional local example. Each article says a studio sold its first print. Which parts have a second source?",
+  "policy": "Require two groups, no opposing account and no unresolved path. The transaction and payout claims are separate.",
+  "threshold": 2,
+  "claims": {
+    "order": "The studio received its first order.",
+    "paid": "The studio received a payout."
+  },
+  "origins": {
+    "post": ["studio", "Studio diary"],
+    "clip": ["studio", "Screenshot of the diary"],
+    "buyer": ["reader", "Customer interview"],
+    "ledger": ["printer", "Confirmation from the print shop"]
+  },
+  "questions": {
+    "check": ["Did the editor call the print shop?", "No, the diary was the only source", "Yes, the print shop confirmed"]
+  },
+  "reports": [
+    {"id":"one","name":"Studio journal","text":"We received an order and a payout.","links":{"order":"+post","paid":"+post"}},
+    {"id":"two","name":"Design page","text":"The customer confirmed placing an order. Our payout figure is from the journal screenshot.","links":{"order":"+buyer","paid":"+clip"}},
+    {"id":"three","name":"Weekly roundup","text":"Order from the design page. The payout credit is unclear.","links":{"order":"=two","paid":["check","=two","+ledger"]}}
+  ]
+}

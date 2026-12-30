@@ -1,0 +1,70 @@
+[
+  {
+    "claim": "departure",
+    "reports": 6,
+    "worlds": 2,
+    "counts": [
+      1
+    ],
+    "verdict": "short",
+    "calls": 0,
+    "first": null
+  },
+  {
+    "claim": "bicycles",
+    "reports": 6,
+    "worlds": 1,
+    "counts": [
+      3
+    ],
+    "verdict": "meets",
+    "calls": 0,
+    "first": null
+  },
+  {
+    "claim": "bell",
+    "reports": 6,
+    "worlds": 4,
+    "counts": [
+      1,
+      2,
+      3
+    ],
+    "verdict": "ask",
+    "calls": 2,
+    "first": "credit"
+  },
+  {
+    "claim": "flag",
+    "reports": 5,
+    "worlds": 1,
+    "counts": [
+      2
+    ],
+    "verdict": "disputed",
+    "calls": 0,
+    "first": null
+  },
+  {
+    "claim": "ticket",
+    "reports": 4,
+    "worlds": 1,
+    "counts": [
+      0
+    ],
+    "verdict": "unresolved",
+    "calls": 0,
+    "first": null
+  },
+  {
+    "claim": "kayak",
+    "reports": 2,
+    "worlds": 2,
+    "counts": [
+      2
+    ],
+    "verdict": "meets",
+    "calls": 0,
+    "first": null
+  }
+]
